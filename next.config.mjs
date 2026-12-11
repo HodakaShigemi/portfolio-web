@@ -1,4 +1,3 @@
-import remarkGfm from 'remark-gfm'
 import createMDX from '@next/mdx'
 // import NextConfig from '@type/next'
 // import BundleAnalyzer from '@next/bundle-analyzer'
@@ -17,7 +16,7 @@ const nextConfig = {
 const withMDX = createMDX({
   // Add markdown plugins here, as desired
   options: {
-    remarkPlugins: [remarkGfm],
+    remarkPlugins: ['remark-gfm'],
     rehypePlugins: [],
   },
 })

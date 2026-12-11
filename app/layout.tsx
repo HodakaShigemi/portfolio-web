@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Inter, Mate } from "next/font/google";
 import { GoogleAnalytics } from "@next/third-parties/google";
-import { AppRouterCacheProvider } from "@mui/material-nextjs/v13-appRouter";
+import { AppRouterCacheProvider } from "@mui/material-nextjs/v16-appRouter";
 import { StyledEngineProvider, ThemeProvider } from "@mui/material/styles";
 import "./globals.css";
 import CssBaseline from "@mui/material/CssBaseline";
