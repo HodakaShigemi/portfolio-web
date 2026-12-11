@@ -42,24 +42,24 @@ const engineerWorks: WorkDocProps = {
   ],
 };
 
-const Career = () => {
-  const WorkDoc = (props: WorkDocProps) => {
-    return (
-      <div>
-        <h4>{props.desc}</h4>
-        <ul className="list-career-works">
-          {props.works.map((work, index) => {
-            return (
-              <li key={index} className={work.icon}>
-                {work.desc}
-              </li>
-            );
-          })}
-        </ul>
-      </div>
-    );
-  };
+const WorkDoc = (props: WorkDocProps) => {
+  return (
+    <div>
+      <h4>{props.desc}</h4>
+      <ul className="list-career-works">
+        {props.works.map((work, index) => {
+          return (
+            <li key={index} className={work.icon}>
+              {work.desc}
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+};
 
+const Career = () => {
   const works = [
     {
       as: "manager",

@@ -54,22 +54,6 @@ const MailForm = () => {
       });
   };
 
-  const SubmitButton = () => {
-    const { pending } = sendState;
-    return (
-      <Button
-        type="submit"
-        color="secondary"
-        variant="contained"
-        disabled={pending}
-        // onClick={handleSubmit}
-        sx={{ color: "primary.light" }}
-      >
-        {pending ? "送信中..." : "送信"}
-      </Button>
-    );
-  };
-
   return (
     <Box
       component="form"
@@ -112,7 +96,15 @@ const MailForm = () => {
         control={control}
         multiline={true}
       />
-      <SubmitButton />
+      <Button
+        type="submit"
+        color="secondary"
+        variant="contained"
+        disabled={sendState.pending}
+        sx={{ color: "primary.light" }}
+      >
+        {sendState.pending ? "送信中..." : "送信"}
+      </Button>
       <div
         className={`flex justify-center mt-4 ${
           sendState.success ? "" : "text-red-600"
